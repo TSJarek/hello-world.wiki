@@ -1,1 +1,1 @@
-footer
+stopka
